@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Jey Prabu – Software Development Engineer</title>
+<meta name="description" content="Jey Prabu is a Java and Python backend engineer working on microservices, security operations and AI-integrated workflows.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #f1f4f7;
+  --ink: #13222d;
+  --muted: #566772;
+  --line: #d3dce3;
+  --accent: #3b39d6;
+  --accent-ink: #ffffff;
+  --font: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0e1519;
+    --ink: #e5ecf1;
+    --muted: #93a4af;
+    --line: #26343d;
+    --accent: #a3a9ff;
+    --accent-ink: #0e1519;
+    color-scheme: dark;
+  }
+}
+html[data-theme="dark"], :root[data-theme="dark"] {
+    --bg: #0e1519;
+    --ink: #e5ecf1;
+    --muted: #93a4af;
+    --line: #26343d;
+    --accent: #a3a9ff;
+    --accent-ink: #0e1519;
+    color-scheme: dark;
+}
+:root { box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
+html { scroll-padding-top: env(safe-area-inset-top, 0px); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 1.0625rem/1.6 var(--font);
+}
+a { color: inherit; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+
+.layout {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) 1fr;
+  gap: 4rem;
+}
+aside {
+  position: sticky;
+  top: 0;
+  align-self: start;
+  padding: 4rem 0;
+}
+h1 {
+  font-size: clamp(3.25rem, 7vw, 5.25rem);
+  line-height: .92;
+  font-weight: 800;
+  letter-spacing: -.035em;
+  margin: 0 0 1.25rem;
+}
+.role { font-weight: 600; font-size: 1.15rem; margin: 0 0 .75rem; }
+.summary { color: var(--muted); margin: 0 0 1.75rem; max-width: 34ch; }
+.links { display: flex; flex-wrap: wrap; gap: .6rem; margin-bottom: 2rem; }
+.btn {
+  text-decoration: none;
+  font-weight: 600;
+  padding: .55rem 1rem;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+}
+.btn:hover { background: var(--ink); color: var(--bg); }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.btn.primary:hover { filter: brightness(1.1); background: var(--accent); color: var(--accent-ink); }
+nav { display: flex; flex-direction: column; gap: .35rem; }
+nav a { color: var(--muted); text-decoration: none; font-weight: 600; width: fit-content; }
+nav a:hover { color: var(--accent); }
+
+main { padding: 4rem 0 5rem; }
+section { margin-bottom: 4rem; }
+h2 {
+  font-size: 1.9rem;
+  letter-spacing: -.02em;
+  font-weight: 800;
+  margin: 0 0 1.75rem;
+}
+h3 { font-size: 1.2rem; margin: 0; font-weight: 600; }
+.meta { color: var(--muted); font-size: .98rem; margin: .1rem 0 .75rem; }
+
+/* experience is a real timeline */
+.timeline { border-left: 2px solid var(--line); padding-left: 1.75rem; margin-left: .4rem; }
+.job { position: relative; margin-bottom: 2.5rem; }
+.job::before {
+  content: "";
+  position: absolute;
+  left: calc(-1.75rem - 7px);
+  top: .5rem;
+  width: 12px; height: 12px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid var(--bg);
+  box-sizing: content-box;
+}
+ul { margin: 0; padding-left: 1.1rem; }
+li { margin-bottom: .55rem; max-width: 68ch; }
+li::marker { color: var(--accent); }
+
+.project { padding: 1.5rem 0; border-top: 1px solid var(--line); }
+.project:last-child { border-bottom: 1px solid var(--line); }
+.project h3 a { text-decoration-thickness: 2px; text-underline-offset: 4px; text-decoration-color: var(--accent); }
+.project h3 a:hover { color: var(--accent); }
+
+dl.skills { margin: 0; display: grid; grid-template-columns: 11rem 1fr; gap: .9rem 1.5rem; }
+dl.skills dt { font-weight: 600; }
+dl.skills dd { margin: 0; color: var(--muted); }
+
+footer { color: var(--muted); font-size: .95rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+
+@media (max-width: 820px) {
+  .layout { grid-template-columns: 1fr; gap: 0; }
+  aside { position: static; padding: 3rem 0 1rem; }
+  nav { flex-direction: row; flex-wrap: wrap; gap: 1.25rem; }
+  main { padding-top: 2rem; }
+  dl.skills { grid-template-columns: 1fr; gap: .15rem; }
+  dl.skills dd { margin-bottom: .85rem; }
+}
+</style>
+</head>
+<body>
+<div class="layout">
+
+  <aside>
+    <h1>Jey<br>Prabu</h1>
+    <p class="role">Software Development Engineer</p>
+    <p class="summary">I build Java and Python backends for microservices and security operations, and I’m growing into AI-integrated workflows.</p>
+    <div class="links">
+      <a class="btn primary" href="mailto:jeyprabuofficial@gmail.com">Email me</a>
+      <a class="btn" href="https://linkedin.com/in/jeyprabu" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn" href="https://github.com/jeyprabu" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <nav aria-label="Sections">
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+    </nav>
+  </aside>
+
+  <main>
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="timeline">
+
+        <article class="job">
+          <h3>Associate Software Engineer, Accenture</h3>
+          <p class="meta">May 2025 – August 2026, Coimbatore</p>
+          <ul>
+            <li>Built a Spring Boot microservice that connects Proofpoint and Microsoft Defender through custom REST connectors, pulling security telemetry for 500+ daily alerts used in email threat investigations.</li>
+            <li>Helped design an event-driven REST microservice that normalizes 5 telemetry fields across 25,000+ daily emails, and tuned its conflict resolution to 70% accuracy.</li>
+            <li>Automated infrastructure monitoring with Python (psutil) across 4+ system metrics and connected it to ServiceNow REST APIs for incident creation and resolution, cutting manual incident handling by up to 90%.</li>
+            <li>Created a Java incident assistant that searches 1,000+ resolved incidents and returns 5+ contextual matches for a new one in about 3 seconds, using similarity search and metadata filtering across 10 attributes.</li>
+            <li>Monitored 500+ AWS EC2 and Azure VM servers for 8 enterprise clients, built health dashboards, and handled root-cause analysis, event triage and production fixes.</li>
+          </ul>
+        </article>
+
+        <article class="job">
+          <h3>App Development Associate, Accenture</h3>
+          <p class="meta">October 2024 – May 2025, Bengaluru</p>
+          <ul>
+            <li>Developed backend modules for 2 prototypes: a customer support app for submitting and handling queries, and an order-processing app with server-side business logic.</li>
+            <li>Fixed 4–5 application defects, including database connection pool leaks, by refactoring long-running transactions and isolating external I/O. Query performance improved by 10–15%.</li>
+            <li>Configured 5-stage Jenkins CI/CD pipelines covering build, test, packaging, artifact management and deployment.</li>
+            <li>Worked in Agile sprints, wrote unit tests for 5 Spring Boot beans, and deployed the prototypes to AWS EC2.</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+
+      <!-- Replace each href below with the link to that project’s own GitHub repo -->
+      <article class="project">
+        <h3><a href="https://github.com/jeyprabu" target="_blank" rel="noopener">LeetCode Coach</a></h3>
+        <p class="meta">Python, LangGraph, LangChain, Ollama, LLMs, SQLite</p>
+        <ul>
+          <li>A stateful agentic AI coach for 75+ coding problems, built as a 5-node LangGraph workflow with 3 conditional routes for analysis, hints and solution evaluation.</li>
+          <li>Three progression levels with graph-state validation and feedback on both the solution and its complexity.</li>
+          <li>Persistent sessions using SQLite checkpoints and UUIDs, tested across 3 core workflow scenarios.</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <h3><a href="https://github.com/jeyprabu" target="_blank" rel="noopener">Travel Itinerary Platform</a></h3>
+        <p class="meta">Java, Spring, Docker, Redis, PostgreSQL, Kubernetes, Grafana, OAuth 2.0</p>
+        <ul>
+          <li>An itinerary planner that uses external geolocation APIs and secures access with JWT and OAuth 2.0.</li>
+          <li>Uses the Google Gemini API to generate personalized, structured plans from 5+ preference metrics.</li>
+          <li>Services talk over REST, with PostgreSQL for storage and Redis caching for scalability.</li>
+          <li>Containerized with Docker and deployed on Kubernetes with CPU-based Horizontal Pod Autoscaling (1–2 replicas per service).</li>
+        </ul>
+      </article>
+
+      <article class="project">
+        <h3><a href="https://github.com/jeyprabu" target="_blank" rel="noopener">System Logs Anomaly Detection</a></h3>
+        <p class="meta">Java, Spring Boot, FastAPI, Python, MongoDB Atlas, Docker</p>
+        <ul>
+          <li>A two-service platform where Spring Boot calls a FastAPI service for ML inference over REST.</li>
+          <li>The pipeline scores 11 telemetry metrics with an Isolation Forest model trained on 50,000+ log records.</li>
+          <li>Saves metadata to MongoDB asynchronously and runs as a multi-container Docker setup.</li>
+          <li>Benchmarked at 11K+ records per second over 10,000 inference batches, and reports the top 3 anomaly drivers with a severity class.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Languages</dt><dd>Java, Python, C/C++, SQL, HTML/CSS</dd>
+        <dt>Backend</dt><dd>Spring, Spring Boot, Hibernate, Flask, FastAPI, REST APIs, OAuth 2.0</dd>
+        <dt>Databases</dt><dd>MySQL, MongoDB, PostgreSQL, SQLite, Redis</dd>
+        <dt>Cloud and DevOps</dt><dd>Docker, Kubernetes, Apache Kafka, CI/CD, Jenkins, Git, GitLab, Maven</dd>
+        <dt>AI and agents</dt><dd>Machine Learning, LangGraph, LangChain, LLM basics, AI agents</dd>
+        <dt>Testing and observability</dt><dd>JUnit, Grafana, Prometheus, Microsoft Defender</dd>
+        <dt>Concepts</dt><dd>Data structures and algorithms, OOP, SDLC, system design, microservices</dd>
+        <dt>Tools</dt><dd>Postman, VS Code, GitHub</dd>
+      </dl>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <h3>B.Sc. Artificial Intelligence and Machine Learning</h3>
+      <p class="meta">Dr. N.G.P. Arts and Science College, Coimbatore. August 2021 – April 2024. 8.33 CGPA.</p>
+    </section>
+
+    <footer>
+      <p>Want to work together? <a href="mailto:jeyprabuofficial@gmail.com">jeyprabuofficial@gmail.com</a></p>
+    </footer>
+  </main>
+
+</div>
+</body>
+</html>
