@@ -11,7 +11,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
 <style>
-:root {
+/* :root {
   --bg: #f1f4f7;
   --ink: #13222d;
   --muted: #566772;
@@ -20,8 +20,19 @@
   --accent-ink: #ffffff;
   --font: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color-scheme: light;
+} */
+
+:root {
+  --bg: #0FA4AF;
+  --ink: #ffffff;
+  --muted: #ffffff;
+  --line: rgba(255, 255, 255, 0.3);
+  --accent: #0FA4AF;
+  --accent-ink: #ffffff;
+  --font: "Bricolage Grotesque", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color-scheme: dark;
 }
-@media (prefers-color-scheme: dark) {
+/* @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #0e1519;
     --ink: #e5ecf1;
@@ -40,6 +51,26 @@ html[data-theme="dark"], :root[data-theme="dark"] {
     --accent: #a3a9ff;
     --accent-ink: #0e1519;
     color-scheme: dark;
+} */
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0FA4AF;
+    --ink: #ffffff;
+    --muted: #ffffff;
+    --line: rgba(255, 255, 255, 0.3);
+    --accent: #0FA4AF;
+    --accent-ink: #ffffff;
+  }
+}
+
+html[data-theme="dark"], :root[data-theme="dark"] {
+  --bg: #0FA4AF;
+  --ink: #ffffff;
+  --muted: #ffffff;
+  --line: rgba(255, 255, 255, 0.3);
+  --accent: #0FA4AF;
+  --accent-ink: #ffffff;
 }
 :root { box-sizing: border-box; padding-top: env(safe-area-inset-top, 0px); padding-bottom: env(safe-area-inset-bottom, 0px); }
 html { scroll-padding-top: env(safe-area-inset-top, 0px); }
@@ -170,7 +201,8 @@ dl.skills dd { margin: 0; color: var(--muted); }
   padding: .35rem .12rem .3rem;
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: color-mix(in srgb, var(--bg) 90%, var(--ink) 4%);
+  /* background: color-mix(in srgb, var(--bg) 90%, var(--ink) 4%); */
+  background: #0FA4AF;
   color: var(--muted);
   text-align: center;
   font-size: .59rem;
@@ -381,7 +413,7 @@ footer { color: var(--muted); font-size: .95rem; padding-top: 1rem; border-top: 
         <p class="meta">Java, Spring, Docker, Redis, PostgreSQL, Kubenetes, Grafana, OAuth 2.0</p>
         <ul>
           <li>Built an <b>itinerary planner</b> integrating external APIs for geolocation, and managed authentication with JWT and OAuth 2.0</li>
-          <li>Integrated <b>Google Gemini API</b> to generate personalized structured plan with <b>5+ preference metrics</b></li>
+          <li>Integrated <b>Groq API</b> to generate personalized structured plan with <b>5+ preference metrics</b></li>
           <li>Implemented <b>REST-based</b> inter-service communication with <b>PostgreSQL persistence and Redis caching</b> for scalablity</li>
           <li>Containerized and deployed services using <b>Docker and Kubernetes</b>, implementing CPU-based <b>Horizontal Pod Autoscaling</b> with <b>1–2 replicas</b> per service.</li>
         </ul>
