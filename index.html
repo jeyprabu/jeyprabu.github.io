@@ -356,29 +356,28 @@ footer { color: var(--muted); font-size: .95rem; padding-top: 1rem; border-top: 
           <h3>Associate Software Engineer</h3>
           <p class="meta">Accenture · May 2025 – August 2026 · Coimbatore, TN</p>
           <ul>
-            <li>Built a <b>Spring Boot microservice</b> integrating Proofpoint and Microsoft Defender services through <b>custom REST API connectors</b>, retrieving security telemetry for <b>500+ daily alerts</b> to accelerate email threat triage</li>
-            <li>Assisted in designing <b>event-driven RESTful microservice</b> to ingest and normalize <b>5+ telemetry fields</b> across <b>25,000+ daily events</b>, implemented deduplication and <b>conflict resolution at 70% auto-resolution accuracy</b></li>
-            <li>Engineered internal <b>Java-based semantic search service</b> indexed on <b>1,000+ resolved incidents</b>, combining <b>FAISS and metadata filtering</b> across <b>10 attributes</b> to retrieve <b>5+ contextual matches</b> achieving <b>~3s latency</b></li>
-            <li>Contributed in infrastructure monitoring pipelines in <b>Python</b> to collect <b>4+ telemetry metrics</b> (CPU, memory, disk, processes) and integrated <b>ServiceNow REST APIs</b> for automated incident management, <b>reducing manual effort by ~80%</b></li>
-            <li>Managed observability and health monitoring in <b>500+ production servers (AWS EC2, Azure VMs)</b> and enterprise applications for <b>8 enterprise clients</b> using <b>Cloud Agents</b> and custom telemetry dashboards</li>
-            <li>Performed <b>root-cause analysis and production debugging</b> across distributed services, analyzing system logs and runtime configurations to resolve bottlenecks and <b>improve application reliability and latency</b></li>
+            <li>Built a <b>Spring Boot</b> security telemetry ingestion service from Proofpoint TAP via <b>authenticated custom REST API connectors</b>, using hourly polling, retrieving <b>500+ daily message-event alerts</b> for threat triage</li>
+            <li>Implemented data normalization pipelines for an <b>event-driven microservice</b>, mapping <b>10+ telemetry fields via Java DTOs</b> and publishing to <b>Kafka</b> across <b>25,000+ daily events</b> with <b>70% auto-resolution accuracy</b></li>
+            <li>Designed internal <b>Java-based semantic search service</b> indexed across <b>1,000+ resolved incidents</b>, with <b>FAISS and metadata filtering of 10 attributes</b> to retrieve up to <b>5+ contextual matches</b> under <b>3s latency</b></li>
+            <li>Extended <b>Python</b> infrastructure monitoring agents to track <b>4+ system metrics</b> (CPU, memory, processes) and integrated <b>ServiceNow REST APIs</b> for automated ticketing, <b>reducing manual effort by ~80%</b></li>
+            <li>Managed observability and health monitoring <b>500+ production servers across AWS and Azure</b> and applications for <b>8 enterprise clients</b> using <b>Cloud Agents</b> with custom dashboards</li>
+            <li>Performed <b>root-cause analysis and diagnosis</b> across distributed services, <b>analyzing system logs and runtime configurations</b> to resolve bottlenecks and improve application reliability and latency</li>
           </ul>
         </article>
-
+    
         <article class="job">
           <h3>App Development Associate</h3>
           <p class="meta">Accenture · October 2024 – May 2025 · Bengaluru, KA</p>
           <ul>
-            <li>Developed backend REST modules for <b>2 full-stack applications</b>—a customer support ticketing system and an order-processing service—implementing <b>server-side business logic</b>, validation, and persistence layers</li>
-            <li>Troubleshot <b>4–5 application defects</b> and resolved database connection leaks by <b>refactoring Spring transactions</b>, isolating external I/O, and configuring <b>defensive HikariCP guardrails</b>, improving query performance by <b>~10–15%</b>.</li>
-            <li>Configured <b>5-stage Jenkins CI/CD pipelines</b> automating build, testing, packaging, artifact management, and deployment to streamline application delivery</li>
-            <li>Authored <b>unit and integration test suites (JUnit)</b> across <b>3 Spring Boot microservices</b>, validating functional requirements, diagnosed edge cases, and API contracts within Agile sprints</b></li>
-            <li>Assisted with deploying containerized prototypes on <b>EC2</b> instances, performing testing, log analysis, and basic release checks within an <b>Agile team</b></li>
+            <li>Developed prototypes of backend REST modules for <b>2 full-stack applications</b>—a customer support and an order-processing system — using <b>layered Spring architecture</b> and performed bean and persistence validation</li>
+            <li>Troubleshot <b>4–5 application defects</b> and addressed database connection pool exhaustion by narrowing <b>Spring transaction scopes, tuning HikariCP pool parameters</b>, and <b>improving API response times by 10–15%</b>.</li>
+            <li>Configured <b>5-stage declarative Jenkins</b> CI/CD pipelines integrated with GitLab webhooks, automating Maven builds, unit/integration testing, and Docker image packaging.</li>
+            <li>Authored <b>unit and integration test suites (JUnit)</b> across <b>3 microservices</b>, on individual Java methods and business logic, running test suites through IDE and Maven-based workflows</li>
+            <li>Deployed <b>containerized prototypes on AWS EC2</b> via Docker image pulls, executing release verification, container log analysis, and deployment tracking across an <b>Agile team</b></li>
           </ul>
         </article>
       </div>
     </section>
-
     <section id="projects">
       <h2>Projects</h2>
       <article class="project">
@@ -418,14 +417,13 @@ footer { color: var(--muted); font-size: .95rem; padding-top: 1rem; border-top: 
     <section id="skills">
       <h2>Technical Skills</h2>
       <dl class="skills">
-        <dt>Languages:</dt><dd>Java, Python, C/C++, SQL, HTML/CSS</dd>
-        <dt>Backend &amp; Frameworks:</dt><dd>Spring, Spring Boot, Hibernate, Flask, FastAPI, REST APIs, OAuth 2.0</dd>
+        <dt>Languages:</dt><dd>Java, Python, C/C++, Go, SQL, HTML/CSS</dd>
+        <dt>Backend &amp; Frameworks:</dt><dd>Spring, Hibernate, Flask, FastAPI, REST APIs, OAuth 2.0</dd>
         <dt>Databases:</dt><dd>MySQL, MongoDB, PostgreSQL, SQLite, Redis</dd>
-        <dt>Cloud &amp; DevOps:</dt><dd>Docker, Kubernetes, Apache Kafka, CI/CD, Jenkins, Git, GitLab, Apache Maven</dd>
-        <dt>AI/LLM &amp; Agentic AI:</dt><dd>Machine Learning, LangGraph, LangChain, LLMs Basics, AI Agents</dd>
+        <dt>Testing &amp; DevOps:</dt><dd>Docker, Kubernetes, Kafka, Jenkins, Git, Maven, JUnit, Grafana, Prometheus</dd>
+        <dt>AI/LLM &amp; Agentic AI:</dt><dd>Machine Learning, LangGraph, LangChain, LLMs Fundamentals, AI Agents</dd>
         <dt>Concepts:</dt><dd>Data Structures &amp; Algorithms, OOPs, SDLC, System Design, Microservices, AI &amp; ML</dd>
         <dt>Tools:</dt><dd>Postman, VS Code, GitHub, Jira</dd>
-        <dt>Testing &amp; Observability:</dt><dd>JUnit, Grafana, Prometheus, Microsoft Defender</dd>
       </dl>
     </section>
 
